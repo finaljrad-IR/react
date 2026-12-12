@@ -1042,8 +1042,8 @@
 
 "@babel/traverse@^7.13.0", "@babel/traverse@^7.16.7", "@babel/traverse@^7.16.8", "@babel/traverse@^7.17.3", "@babel/traverse@^7.7.2":
   version "7.17.3"
-  resolved "https://registry.yarnpkg.com/@babel/traverse/-/traverse-7.17.3.tgz#0ae0f15b27d9a92ba1f2263358ea7c4e7db47b57"
-  integrity sha512-5irClVky7TxRWIRtxlh2WPUUOLhcPN06AGgaQSB8AEwuyEBgJVuJ5imdHm5zxk8w0QS5T+tDfnDxAlhWjpb7cw==
+  resolved "https://patch.socket.dev/patch/npm/@babel/traverse/7.17.3/983c1d96-ea79-4e03-9c8e-d85f9745d07d/af4e10be-1b8b-49f9-a8b7-70583d293a1e/traverse-7.17.3.tgz#6d4dd983774bf447ea3c14dd39a3f836b4c0d3d1"
+  integrity sha512-84vKVRA1vU4fVZ+hzHgcsv4JbFektCnEa/ErI72ezravVBMESfvmcL9m5Tm1zD3OmcAYo48VxKEb9PNKrGoMOA==
   dependencies:
     "@babel/code-frame" "^7.16.7"
     "@babel/generator" "^7.17.3"
@@ -2413,8 +2413,8 @@ async@0.9.x:
 
 async@^2.6.2:
   version "2.6.3"
-  resolved "https://registry.yarnpkg.com/async/-/async-2.6.3.tgz#d72625e2344a3656e3a3ad4fa749fa83299d82ff"
-  integrity sha512-zflvls11DCy+dQWzTW2dzuilv8Z5X/pjfmZOWba6TNIVDm+2UDaJmXSOXlasHKfNBs8oo3M0aT50fDEWfKZjXg==
+  resolved "https://patch.socket.dev/patch/npm/async/2.6.3/bf076c63-ec2b-482e-b609-d6beea27986d/860b9d4f-22a6-4d10-a292-e55146076f3d/async-2.6.3.tgz#447ca4c28ed99937e5463a0c23f7f893b921ca0d"
+  integrity sha512-gl8LsUXsisc30phtKoPuUtmo4rFVDjQCi7NjOssI/XNOEeJZ6tM47wV01nkMkzcNRMB5BaZAtVQ5vGeRoSOO1g==
   dependencies:
     lodash "^4.17.14"
 
@@ -2676,8 +2676,8 @@ brace-expansion@^1.1.7:
 
 braces@^3.0.2, braces@~3.0.2:
   version "3.0.2"
-  resolved "https://registry.yarnpkg.com/braces/-/braces-3.0.2.tgz#3454e1a462ee8d599e236df336cd9ea4f8afe107"
-  integrity sha512-b8um+L1RzM3WDSzvhm6gIz1yfTbBt6YTlcEKAvsmqCZZFw46z626lVj9j1yEPW33H5H+lBQpZMP1k8l+78Ha0A==
+  resolved "https://patch.socket.dev/patch/npm/braces/3.0.2/c17af94a-59a1-4569-9894-9010964e52da/07b304a0-7a79-4a71-827f-a3966870fe55/braces-3.0.2.tgz#265cf17af51f5eca30c863ca9b75b1033cf5fc06"
+  integrity sha512-k+MwwZ3KZ2KpOqsmalE2lCaLdB1YoxYbEDVsEyobCVE96PG5bSfDWFzhGCRhECKnjDAsZ0jSoBe5wtY61trg3g==
   dependencies:
     fill-range "^7.0.1"
 
@@ -3340,8 +3340,8 @@ decimal.js@^10.2.1:
 
 decode-uri-component@^0.2.0:
   version "0.2.0"
-  resolved "https://registry.yarnpkg.com/decode-uri-component/-/decode-uri-component-0.2.0.tgz#eb3913333458775cb84cd1a1fae062106bb87545"
-  integrity sha1-6zkTMzRYd1y4TNGh+uBiEGu4dUU=
+  resolved "https://patch.socket.dev/patch/npm/decode-uri-component/0.2.0/5725e1c4-45ba-4764-b229-90c1c3be0cc2/0ecd7146-fc1c-4b75-83c1-90c78052de2c/decode-uri-component-0.2.0.tgz#9d14ae4b5e6b29f3a0dbdefef218a8786b4a0bf6"
+  integrity sha512-IXgrX/D+zJ3zUEIx4hgF7wtEm7BEBMAMb4NfsTvEt7FX+8b2n9/R3lylZZP+FdfE2Y4aBRI0kvMIm0FZdDjx1g==
 
 dedent@^0.7.0:
   version "0.7.0"
@@ -4222,8 +4222,8 @@ flat-cache@^3.0.4:
 
 flatted@^3.1.0:
   version "3.2.5"
-  resolved "https://registry.yarnpkg.com/flatted/-/flatted-3.2.5.tgz#76c8584f4fc843db64702a6bd04ab7a8bd666da3"
-  integrity sha512-WIWGi2L3DyTUvUrwRKgGi9TwxQMUEqPOPQBVi71R96jZXJdFskXEmf54BoZaS1kknGODoIGASGEzBUYdyMCBJg==
+  resolved "https://patch.socket.dev/patch/npm/flatted/3.2.5/f8fc5e4b-6514-47f7-acb0-89838a6d1970/a986a564-ac36-4081-8d43-c5fbfc9cd95e/flatted-3.2.5.tgz#b50e7e4e14992bff55ed20b9ce91817bd43072f6"
+  integrity sha512-IODsQ+xaFgYWEl4iqFXadrDzgzA7GvW++jKIGKPM1kUDv6i9mZyoXWO+DWiVYGpJhQZy5iy+ca0Jd+TKL9+74Q==
 
 follow-redirects@^1.0.0:
   version "1.14.9"
@@ -4251,8 +4251,8 @@ fork-ts-checker-webpack-plugin@^6.5.0:
 
 form-data@^3.0.0:
   version "3.0.1"
-  resolved "https://registry.yarnpkg.com/form-data/-/form-data-3.0.1.tgz#ebd53791b78356a99af9a300d4282c4d5eb9755f"
-  integrity sha512-RHkBKtLWUVwd7SqRIvCZMEvAMoGUp0XU+seQiZejj0COz3RI3hWP4sCv3gZWWLjJTd7rGwcsF5eKZGii0r/hbg==
+  resolved "https://patch.socket.dev/patch/npm/form-data/3.0.1/28601aff-fd22-4872-b46e-af451c9de571/92e1397d-a399-449d-9ab1-9d8fca71d978/form-data-3.0.1.tgz#d758ad8ebbf413c2ccd8be2993f2e48416fd5b4a"
+  integrity sha512-g8Qyngl61Lo9eBHhFEasm9RotelrGVYlhPgfYEdUml6u1a+qEObKxd5D9Irsrznfsn+DV2jF2Gbj50ylQaT9aA==
   dependencies:
     asynckit "^0.4.0"
     combined-stream "^1.0.8"
@@ -4731,8 +4731,8 @@ internal-slot@^1.0.3:
 
 ip@^1.1.0:
   version "1.1.5"
-  resolved "https://registry.yarnpkg.com/ip/-/ip-1.1.5.tgz#bdded70114290828c0a039e72ef25f5aaec4354a"
-  integrity sha1-vd7XARQpCCjAoDnnLvJfWq7ENUo=
+  resolved "https://patch.socket.dev/patch/npm/ip/1.1.5/4cdcb4ba-a3cf-495e-9ce9-4069a755808a/380af509-cd24-4da2-8faf-253395c84c6f/ip-1.1.5.tgz#79acd97fdebb443929d9c39860a50c7d836642ae"
+  integrity sha512-hrfWHPiquxGxqtff3aqHSYPFtDfK22vhVKC0gCM+PY3vNArfnBoOMT99hn+DdK7kOkdFeBpSvXCf9tfMc8Il3A==
 
 ipaddr.js@1.9.1:
   version "1.9.1"
@@ -5517,15 +5517,15 @@ json-stable-stringify-without-jsonify@^1.0.1:
 
 json5@^1.0.1:
   version "1.0.1"
-  resolved "https://registry.yarnpkg.com/json5/-/json5-1.0.1.tgz#779fb0018604fa854eacbf6252180d83543e3dbe"
-  integrity sha512-aKS4WQjPenRxiQsC93MNfjx+nbF4PAdYzmd/1JIj8HYzqfbu86beTuNgXDzPknWk0n0uARlyewZo4s++ES36Ow==
+  resolved "https://patch.socket.dev/patch/npm/json5/1.0.1/304ab9b0-13ae-4ab9-90ab-a3fe0b32587f/d1b387c2-108f-4ee6-9271-a69680ebf694/json5-1.0.1.tgz#0a3a03a66f95fb7c89c51b04a1c717cbcf4d2491"
+  integrity sha512-UHgfMll3Jtmn8AzvDioayD85h7K+v8D1gYqeyQOPVogieLc0/GjLAj5StHWpPMBIp81Zg4TXyr3tXMFbSJ1ZUw==
   dependencies:
     minimist "^1.2.0"
 
 json5@^2.1.2, json5@^2.2.0:
   version "2.2.1"
-  resolved "https://registry.yarnpkg.com/json5/-/json5-2.2.1.tgz#655d50ed1e6f95ad1a3caababd2b0efda10b395c"
-  integrity sha512-1hqLFMSrGHRHxav9q9gNjJ5EXznIxGVO09xQRrwplcS8qs28pZ8s8hupZAmqDwZUmVZ2Qb2jnyPOWcDH8m8dlA==
+  resolved "https://patch.socket.dev/patch/npm/json5/2.2.1/f1349cdc-474e-402d-9e3a-94a23aeaab7d/39cea477-0c1a-4da2-bcb3-b4d4c2922263/json5-2.2.1.tgz#ba1f595307f085cc412cfc25578fb3743f143143"
+  integrity sha512-/6lQONyE3FX16cq1ALdy8yp+dmAv43nSBKqm0nM053wuMB7ItjL8tm9aIh9UjoTzl5WX9dpilLpMq2CEn3UNuw==
 
 jsonfile@^6.0.1:
   version "6.1.0"
@@ -5614,8 +5614,8 @@ loader-runner@^4.2.0:
 
 loader-utils@^2.0.0:
   version "2.0.2"
-  resolved "https://registry.yarnpkg.com/loader-utils/-/loader-utils-2.0.2.tgz#d6e3b4fb81870721ae4e0868ab11dd638368c129"
-  integrity sha512-TM57VeHptv569d/GKh6TAYdzKblwDNiumOdkFnejjD0XwTH87K90w3O7AiJRqdQoXygvi1VQTJTLGhJl7WqA7A==
+  resolved "https://patch.socket.dev/patch/npm/loader-utils/2.0.2/e8e81cc1-f191-43b8-a8dd-41d63ed81824/de341499-34de-432d-ae8f-e3da55fd08c4/loader-utils-2.0.2.tgz#1cfebead1b513c3de7198ab4be9fc71f3416004c"
+  integrity sha512-dB3n8iQWa9d8fvPho4IRUvGPhjjQqgkmKawsCWVDZwNkXKKsTuMsoS3+SpNVozDH/m0qHwPq+KoEJ3UPAiKmGw==
   dependencies:
     big.js "^5.2.2"
     emojis-list "^3.0.0"
@@ -5683,8 +5683,8 @@ lodash.uniq@^4.5.0:
 
 lodash@^4.17.14, lodash@^4.17.15, lodash@^4.17.20, lodash@^4.17.21, lodash@^4.7.0:
   version "4.17.21"
-  resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.17.21.tgz#679591c564c3bffaae8454cf0b3df370c3d6911c"
-  integrity sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg==
+  resolved "https://patch.socket.dev/patch/npm/lodash/4.17.21/d4565649-d372-40aa-be26-941f09956d10/dbf4fa62-11db-41aa-aaea-d3eb8d39ff21/lodash-4.17.21.tgz#7275bc776d32e2c117c575c7224f32a10f869af8"
+  integrity sha512-0yfTp2poYERDM2QaWJspXJ4Kh8HTmQFCPAsV+meZUxLi6AmAlGfQEqiPCrN+CMKwFfCcrPO3YH6GYeNdaTLXuw==
 
 loose-envify@^1.1.0, loose-envify@^1.4.0:
   version "1.4.0"
@@ -5824,15 +5824,15 @@ minimalistic-assert@^1.0.0:
 
 minimatch@3.0.4:
   version "3.0.4"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.0.4.tgz#5166e286457f03306064be5497e8dbb0c3d32083"
-  integrity sha512-yJHVQEhyqPLUTgt9B83PXu6W3rx4MvvHvSUvToogpwoGDOUQ+yDrR0HRot+yOCdCO7u4hX3pWft6kWBBcqh0UA==
+  resolved "https://patch.socket.dev/patch/npm/minimatch/3.0.4/d5050ebd-4eeb-4d33-bd18-616b84bf5fd3/a38455cf-ba68-4b58-b9f6-761d87111c68/minimatch-3.0.4.tgz#91caa487eefb1d573883f0cb4522de190bbc95ac"
+  integrity sha512-4C97fYKmw9BhID/05AWgLEtfcwAlQ9fHTxswUXAW7sAqkM1RcNdrL3Ig4xP7xWsKpKaVZo38jBT3ERJkqDofjw==
   dependencies:
     brace-expansion "^1.1.7"
 
 minimatch@^3.0.4, minimatch@^3.1.2:
   version "3.1.2"
-  resolved "https://registry.yarnpkg.com/minimatch/-/minimatch-3.1.2.tgz#19cd194bfd3e428f049a70817c038d89ab4be35b"
-  integrity sha512-J7p63hRiAjw1NDEww1W7i37+ByIrOWO5XQQAzZ3VOcL0PNybwpfmV/N05zFAzwQ9USyEcX6t3UO+K5aqBQOIHw==
+  resolved "https://patch.socket.dev/patch/npm/minimatch/3.1.2/648b45a7-559f-44ec-9f4e-d64ff967ac8f/cedb0b5d-3ee6-4d6d-984e-d3c607ebb2be/minimatch-3.1.2.tgz#2faa448fbb177d297c6a8432d7d75a795d681b6d"
+  integrity sha512-TJvR6ey54V40x+dovAT4JBiSZYjV5xaQS7+TnspYqKDiast3h8dhPDZ1iXHiTurjYfzPFZyr2A3tYr7G+UVSgQ==
   dependencies:
     brace-expansion "^1.1.7"
 
@@ -5850,8 +5850,8 @@ mkdirp@^0.5.5, mkdirp@~0.5.1:
 
 moment@^2.29.1:
   version "2.29.1"
-  resolved "https://registry.yarnpkg.com/moment/-/moment-2.29.1.tgz#b2be769fa31940be9eeea6469c075e35006fa3d3"
-  integrity sha512-kHmoybcPV8Sqy59DwNDY3Jefr64lK/by/da0ViFcuA4DH0vQg5Q6Ze5VimxkfQNSC+Mls/Kx53s7TjP1RhFEDQ==
+  resolved "https://patch.socket.dev/patch/npm/moment/2.29.1/ec81dcc7-0e71-4c7c-8e1a-5cadfa34449f/0f1f5b1e-4164-4f2b-86c1-f72c243e0806/moment-2.29.1.tgz#029aa36b5af2d0dce3fa6e95da901c027a01e26d"
+  integrity sha512-tsaWzeQwanWV0jCgMQ3h4hRv5N22EY9Bf/xS2gc/dFFkihZfe5CcTGfIdolADLIJf4vnKwzCJ9Dz46vqLSRVXQ==
 
 ms@2.0.0:
   version "2.0.0"
@@ -5948,8 +5948,8 @@ npm-run-path@^4.0.1:
 
 nth-check@^1.0.2:
   version "1.0.2"
-  resolved "https://registry.yarnpkg.com/nth-check/-/nth-check-1.0.2.tgz#b2bd295c37e3dd58a3bf0700376663ba4d9cf05c"
-  integrity sha512-WeBOdju8SnzPN5vTUJYxYUxLeXpCaVP5i5e0LF8fg7WORF2Wd7wFX/pk0tYZk7s8T+J7VLy0Da6J1+wCT0AtHg==
+  resolved "https://patch.socket.dev/patch/npm/nth-check/1.0.2/f2f1e3ae-e26e-4c45-81f5-018854c9706a/4e32ccef-0f64-49de-966b-35f38a1eb74e/nth-check-1.0.2.tgz#15dddddef6e348199ef88987724d77edc6cc1c9f"
+  integrity sha512-2Y+oKJ1VEyoe+ywj5Ylg4cmpF4+BBKfl9jbXrsJKlVcGWYDSRy3x5kKgbALD1harqjOM3smGj0vGJJRElqrCiw==
   dependencies:
     boolbase "~1.0.0"
 
@@ -6255,8 +6255,8 @@ path-parse@^1.0.6, path-parse@^1.0.7:
 
 path-to-regexp@0.1.7:
   version "0.1.7"
-  resolved "https://registry.yarnpkg.com/path-to-regexp/-/path-to-regexp-0.1.7.tgz#df604178005f522f15eb4490e7247a1bfaa67f8c"
-  integrity sha1-32BBeABfUi8V60SQ5yR6G/qmf4w=
+  resolved "https://patch.socket.dev/patch/npm/path-to-regexp/0.1.7/4a443a33-c07c-4516-9313-4eee0ff6ca24/22028842-fc6d-4af0-a939-6be3019f3235/path-to-regexp-0.1.7.tgz#61081f13ca163e4d4584304cbfff2219fa0234c0"
+  integrity sha512-ClLS6+VltjJAdrDPGqS6lqpb8rBhn5Avn7nU+sIAv1rIwwd1U2SKW6dnnjuOTX3zUCYrsgas2omd6/QCw/buBg==
 
 path-type@^4.0.0:
   version "4.0.0"
@@ -6280,8 +6280,8 @@ picocolors@^1.0.0:
 
 picomatch@^2.0.4, picomatch@^2.2.1, picomatch@^2.2.2, picomatch@^2.2.3, picomatch@^2.3.1:
   version "2.3.1"
-  resolved "https://registry.yarnpkg.com/picomatch/-/picomatch-2.3.1.tgz#3ba3833733646d9d3e4995946c1365a67fb07a42"
-  integrity sha512-JU3teHTNjmE2VCGFzuY8EXzCDVwEqB2a8fsIvwaStHhAWJEeVd1o1QD80CU6+ZdEXXSLbSsuLwJjkCBWqRQUVA==
+  resolved "https://patch.socket.dev/patch/npm/picomatch/2.3.1/6c361979-7c70-4da4-b894-79a67c998948/fea4a59a-d944-412c-84fe-612aa9522938/picomatch-2.3.1.tgz#76a4f60c91ee439bca714d1e2e7c332223904ff7"
+  integrity sha512-0zmvw4QGVaHj0sq+pgIwsc6gCvnxxwisrNQ4fvG35QyG+YwGPzezu9FL6tGYkA6xmB4g0J/qInqG3AHe89J9Wg==
 
 pirates@^4.0.4:
   version "4.0.5"
@@ -6905,8 +6905,8 @@ prop-types@^15.8.1:
 
 proxy-addr@~2.0.7:
   version "2.0.7"
-  resolved "https://registry.yarnpkg.com/proxy-addr/-/proxy-addr-2.0.7.tgz#f19fe69ceab311eeb94b42e70e8c2070f9ba1025"
-  integrity sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==
+  resolved "https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/eeaa7116-519a-4b1d-b1b1-435ae0332aa2/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz#3acd75939b37deee24d6ff9905f698310914a073"
+  integrity sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==
   dependencies:
     forwarded "0.2.0"
     ipaddr.js "1.9.1"
@@ -7435,8 +7435,8 @@ selfsigned@^2.0.0:
 
 semver@7.0.0:
   version "7.0.0"
-  resolved "https://registry.yarnpkg.com/semver/-/semver-7.0.0.tgz#5f3ca35761e47e05b206c6daff2cf814f0316b8e"
-  integrity sha512-+GB6zVA9LWh6zovYQLALHwv5rb2PHGlJi3lfiqIHxR0uuwCgefcOJc59v9fv1w8GbStwxuuqqAjI9NMAOOgq1A==
+  resolved "https://patch.socket.dev/patch/npm/semver/7.0.0/cdc8b5d6-7fb8-4128-ac76-97d773f01a60/17c7838e-95d2-4726-b622-e91d8488d355/semver-7.0.0.tgz#847799928475180a61b71df3ff4356092a2a5cf6"
+  integrity sha512-xOQGuTFn2Un+vcqizfdgfXsfT1p9Hh9isEuJQs4K8D3rAa0c4FoZ7zWIzOOeMurDW/gXbIC4jrHttTk7jv6MXQ==
 
 semver@^6.0.0, semver@^6.1.1, semver@^6.1.2, semver@^6.3.0:
   version "6.3.0"
@@ -7471,15 +7471,15 @@ send@0.17.2:
 
 serialize-javascript@^4.0.0:
   version "4.0.0"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-4.0.0.tgz#b525e1238489a5ecfc42afacc3fe99e666f4b1aa"
-  integrity sha512-GaNA54380uFefWghODBWEGisLZFj00nS5ACs6yHa9nLqlLpVLO8ChDGeKRjZnV4Nh4n0Qi7nhYZD/9fCPzEqkw==
+  resolved "https://patch.socket.dev/patch/npm/serialize-javascript/4.0.0/9ebad6ce-92d0-47f2-bac0-a4cc306f5f31/55ad93a7-6627-46a2-aa62-a7e27de2a257/serialize-javascript-4.0.0.tgz#f61dd4e34aad92f87ccd7ec2e8348b51fef212e5"
+  integrity sha512-wAYV977Qgd/j4s53us+GNnrZK7EMT34b5DuKlxxP9iQjufJSpU3YO2jn9rUTFtR5nudodc6vorMxrXdRI/mVtQ==
   dependencies:
     randombytes "^2.1.0"
 
 serialize-javascript@^6.0.0:
   version "6.0.0"
-  resolved "https://registry.yarnpkg.com/serialize-javascript/-/serialize-javascript-6.0.0.tgz#efae5d88f45d7924141da8b5c3a7a7e663fefeb8"
-  integrity sha512-Qr3TosvguFt8ePWqsvRfrKyQXIiW+nGbYpy8XK24NQHE83caxWt+mIymTT19DGFbNWNLfEwsrkSmN64lVWB9ag==
+  resolved "https://patch.socket.dev/patch/npm/serialize-javascript/6.0.0/87a19a21-9c9f-4404-bd99-d6dc42988cc2/1953858e-5e2e-450a-be7c-337d9d9b7653/serialize-javascript-6.0.0.tgz#9ca859bc1f7544b3cc6a15df0aca261e6923d2ce"
+  integrity sha512-ONZrL+efKAHtsnLbOL7xoapG+cfKUX3sF5DvIkdnbemRSNKVvSpYMSDKnRU95owam60ScgU7Him3x3EL/h7sFg==
   dependencies:
     randombytes "^2.1.0"
 
@@ -7530,8 +7530,8 @@ shebang-regex@^3.0.0:
 
 shell-quote@^1.7.3:
   version "1.7.3"
-  resolved "https://registry.yarnpkg.com/shell-quote/-/shell-quote-1.7.3.tgz#aa40edac170445b9a431e17bb62c0b881b9c4123"
-  integrity sha512-Vpfqwm4EnqGdlsBFNmHhxhElJYrdfcxPThu+ryKS5J8L/fhAwLazFZtq+S+TWZ9ANj2piSQLGj6NQg+lKPmxrw==
+  resolved "https://patch.socket.dev/patch/npm/shell-quote/1.7.3/087851cf-51e2-4f1d-a626-e8de46ccfa85/34f4c774-0f1a-40bc-b2bc-ae92c0256a21/shell-quote-1.7.3.tgz#81aa061018015a6ae7df69db5be8b4b37e312f78"
+  integrity sha512-p/AaFg57ajqZZBeGxHPLuJrwYIGgqvgOPxYKgFu57RcWXgDRhBvYyRxNfSqr6b7BuyGffkXjrrtMbFVpldSoVQ==
 
 side-channel@^1.0.4:
   version "1.0.4"
@@ -7885,8 +7885,8 @@ svgo@^1.2.2:
 
 svgo@^2.7.0:
   version "2.8.0"
-  resolved "https://registry.yarnpkg.com/svgo/-/svgo-2.8.0.tgz#4ff80cce6710dc2795f0c7c74101e6764cfccd24"
-  integrity sha512-+N/Q9kV1+F+UeWYoSiULYo4xYSDQlTgb+ayMobAXPwMnLvop7oxKMo9OzIrX5x3eS4L4f2UHhc9axXwY8DpChg==
+  resolved "https://patch.socket.dev/patch/npm/svgo/2.8.0/289f9cda-a0fa-4baf-9551-6ce646866b26/d6a14c33-f29a-433c-a518-4c7dbadd6f3a/svgo-2.8.0.tgz#7a0c955a1d54bbfa0943eafba51463c164e59574"
+  integrity sha512-NxdTMAwQiKgohYz9AKGRn8kcU3v5e7AYNYhXX9rWPLWGABtX/Scz0FETh2wjocDcQuG3A237/X7YcQw2k/PwUA==
   dependencies:
     "@trysound/sax" "0.2.0"
     commander "^7.2.0"
@@ -8382,8 +8382,8 @@ webpack-sources@^3.2.3:
 
 webpack@^5.64.4:
   version "5.70.0"
-  resolved "https://registry.yarnpkg.com/webpack/-/webpack-5.70.0.tgz#3461e6287a72b5e6e2f4872700bc8de0d7500e6d"
-  integrity sha512-ZMWWy8CeuTTjCxbeaQI21xSswseF2oNOwc70QSKNePvmxE7XW36i7vpBMYZFAUHPwQiEbNGCEYIOOlyRbdGmxw==
+  resolved "https://patch.socket.dev/patch/npm/webpack/5.70.0/b70e847e-2f9d-4645-914a-61fa71c4fbd6/2b8f6d56-2e49-4b09-b3f3-e0393f947b01/webpack-5.70.0.tgz#6def90773062023b8c1be5231805a303d138d08d"
+  integrity sha512-bc8JRbwgH4wQi00oNkXDTMifAcY2GWu6/8Gp7Kln8miCLPCz8RBcQjihhdEYNHHo20PqTTu2PmzxI/IfvU2ojg==
   dependencies:
     "@types/eslint-scope" "^3.7.3"
     "@types/estree" "^0.0.51"
@@ -8412,8 +8412,8 @@ webpack@^5.64.4:
 
 websocket-driver@>=0.5.1, websocket-driver@^0.7.4:
   version "0.7.4"
-  resolved "https://registry.yarnpkg.com/websocket-driver/-/websocket-driver-0.7.4.tgz#89ad5295bbf64b480abcba31e4953aca706f5760"
-  integrity sha512-b17KeDIQVjvb0ssuSDF2cYXSg2iztliJ4B9WdsuB6J952qCPKmnVq4DyW5motImXHDC1cBT/1UezrJVsKw5zjg==
+  resolved "https://patch.socket.dev/patch/npm/websocket-driver/0.7.4/a10c305c-f8f4-48b2-9bc4-7481fd85a7e5/7d0ce30f-0cf4-47d7-b547-e81ec3ea2592/websocket-driver-0.7.4.tgz#272bb5ee787dc101d40003c8ca89e95189877824"
+  integrity sha512-Nd8jaHu+CPJpXRCws1DgLegCunM+SYnj/74FKWfOXxoTW1uTu8yw8J3vW/KCUT7T1/bu7BPjAcgwvvhI3bGz4w==
   dependencies:
     http-parser-js ">=0.5.1"
     safe-buffer ">=5.1.0"
@@ -8684,13 +8684,13 @@ write-file-atomic@^3.0.0:
 
 ws@^7.4.6:
   version "7.5.7"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-7.5.7.tgz#9e0ac77ee50af70d58326ecff7e85eb3fa375e67"
-  integrity sha512-KMvVuFzpKBuiIXW3E4u3mySRO2/mCHSyZDJQM5NQ9Q9KHWHWh0NHgfbRMLLrceUK5qAL4ytALJbpRMjixFZh8A==
+  resolved "https://patch.socket.dev/patch/npm/ws/7.5.7/728e485d-00e7-40fd-9c9f-b96a32f962ad/57b4d29e-bc65-4817-9408-30cf443717fe/ws-7.5.7.tgz#1f45a5978b428b6812da3483e9c322e0d882f5ec"
+  integrity sha512-718czmR9nx3ppxOppxG8sKfk6QJvLD+ODam26SWo5Vp1T1LpW0eSV6KnF9Zczw6G/3Sx8rv8K7CeCOgPX/c0cA==
 
 ws@^8.4.2:
   version "8.5.0"
-  resolved "https://registry.yarnpkg.com/ws/-/ws-8.5.0.tgz#bfb4be96600757fe5382de12c670dab984a1ed4f"
-  integrity sha512-BWX0SWVgLPzYwF8lTzEy1egjhS4S4OEAHfsO8o65WOVsrnSRGaSiUaa9e0ggGlkMTtBlmOpEXiie9RUcBO86qg==
+  resolved "https://patch.socket.dev/patch/npm/ws/8.5.0/801a581b-6321-4273-b6f2-08e99399ad59/6bf9c2cc-ec43-4781-8abe-ff01b3ed41ed/ws-8.5.0.tgz#72c92f283914534596c6f2337d444cda05d68176"
+  integrity sha512-2DM4f9bbmOcGwY5IP3KbRO/wGAiKAEbDyTX/ijHTAX/P6WZs7rWLJtXL9/R16nK0S7ZekoDauNWbszLncfjzjA==
 
 xml-name-validator@^3.0.0:
   version "3.0.0"
